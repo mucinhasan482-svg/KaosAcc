@@ -1,0 +1,12 @@
+name: KaosAC
+version: '1.0'
+main: KaosAC
+api-version: '1.21'
+commands:
+  kaosac:
+    permission: kaosac.admin
+  sikayet:
+    description: Oyuncu sikayet et
+permissions:
+  kaosac.admin:
+    default: op
